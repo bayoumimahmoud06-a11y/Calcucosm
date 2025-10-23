@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Cosmetics Lab Manager",
+  "description": "An interactive web app for managing a small cosmetics lab. It helps track materials, recipes, production, sales, and expenses to calculate real-time profit and loss, with full support for Arabic (RTL) interface.",
+  "requestFramePermissions": []
+}
